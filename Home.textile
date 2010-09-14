@@ -2,4 +2,17 @@ Welcome to the motion wiki!
 
 Just created a GIT repository from motion svn , get it using GIT :
 
-git clone  git://github.com/sackmotion/motion.git
+_git clone  git://github.com/sackmotion/motion.git_
+
+
+*Project home page*:
+
+FosWiki & Sourceforge pages , choose from :
+
+"Motion home page":http://motion.sf.net
+
+*Mailiing List*
+
+ There are 2 mailing lists you can subscribe or read archives.
+
+"Mailiing lists":http://www.lavrsen.dk/foswiki/bin/view/Motion/MailingList
