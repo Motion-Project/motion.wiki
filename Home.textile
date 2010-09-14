@@ -1,1 +1,5 @@
 Welcome to the motion wiki!
+
+Just created a GIT repository from motion , get it using GIT :
+
+git clone  git://github.com/sackmotion/motion.git
