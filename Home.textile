@@ -1,4 +1,4 @@
-Welcome to the motion wiki!
+Welcome to the motion wiki !
 
 Just created a GIT repository from motion svn , get it using GIT :
 
