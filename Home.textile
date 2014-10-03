@@ -21,6 +21,3 @@ Additional changes since that commit that need an assigned version:
 16.  configure clean up.
 
 Since many of these are either not complete or not fully tested, The items included for version 3.4 need to be cherry picked.  
-
-Mandatory (in my opinion) items would include 3. and 6.  Additional suggestions for inclusion in this long overdue update are welcome.  
-
