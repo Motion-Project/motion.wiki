@@ -1,3 +1,1 @@
-New version of Motion (3.4) is being assembled.
-
-Starting commit point is de77c45abc57d3f629ce13f966f937384967dcec
+Home
