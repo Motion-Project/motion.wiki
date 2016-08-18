@@ -2,7 +2,7 @@ The following is a list of other projects that relate to the Motion application:
 
 [motionEye](https://github.com/ccrisan/motioneye/) : A modern and responsive web frontend for motion. The goal is to provide the user with an accessible web interface for most of the options available with ﻿motion﻿. 
 
-[motionEyeOS](https://github.com/ccrisan/motioneyeos/) : A lightweight distribution created especially for motionEye on the PI.
+[motionEyeOS](https://github.com/ccrisan/motioneyeos/) : A lightweight distribution created especially for motionEye on single board computers.  
 
 
 If you have an application that you'd like to have listed here, please contact maintainers with the name, link and description for consideration.
