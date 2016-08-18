@@ -1,1 +1,1 @@
-http://www.lavrsen.dk/foswiki/bin/view/Motion/MotionGuideInstallation
+To compile the Motion software from source requires many packages.  Included with the source code are two files that describe the process.  The file INSTALL includes a very abbreviated description the required packages and processes.  If instructions within that file are not sufficient or issues are encountered, then it is recommended that the Motion guide (motion_guide.html) be read.  The guide contains very detailed instructions written so that regular users can compile the software.  
