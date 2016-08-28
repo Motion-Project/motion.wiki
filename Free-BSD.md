@@ -1,3 +1,1 @@
-http://www.lavrsen.dk/twiki/bin/view/Motion/FreeBSD
-
-http://www.lavrsen.dk/twiki/bin/view/Motion/HowtoMotionPwcFreeBSD
+Motion has been reported to function under FreeBSD with a few modifications.  BSD users are encouraged to contact the maintainers with pull requests or additional instructions for this page that may be useful to other users.
