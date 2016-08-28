@@ -5,7 +5,7 @@ A:  Not for the foreseeable future.  In addition to the technical complexities a
 A:  First, the application may also be prepackaged into your distribution so check the version there.  Next, if the distribution packaged version is too old and you need a newer version, you can get the latest release packages [here](https://github.com/Motion-Project/motion/releases).  Finally, if you need all the latest fixes, you can obtain the source code from the repo and follow the instructions [here](http://htmlpreview.github.io/?https://github.com/Motion-Project/motion/blob/master/motion_guide.html#Build_and_install_from_sources).  
 
 ### ### ### ### ### ### ### Q:  How come I am not getting any response to my issue/pull?  
-The work on the Motion application is expected to be seasonal.  From January of each year to September, one of the maintainers is only able commit minimal time to working on the application.  During this time, issues/pulls may not be able to be immediately addressed.
+The work on the Motion application is expected to be seasonal.  From January of each year to September, one of the maintainers is only able spend minimal time working on the application.  During this time, issues/pulls may not be able to be immediately addressed.
 
 ### ### ### ### ### ### ### Q:  How come there is not a GUI interface?   
 The Motion application is intended to be a small core component with many configuration options.  Other applications can choose to wrap around the Motion application to provide a GUI interface.  This allows users the choice of whether they need the overhead associated with the GUI or only need the core functionality that the Motion application provides.
