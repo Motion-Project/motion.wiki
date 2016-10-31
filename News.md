@@ -1,5 +1,5 @@
 ### _2016/10/30 - 2016/2017 Development Cycle_  
-The development time available from Mr-Dave will be wrapping up in early November and is expected to resume sometime in August 2017.
+The development time available from Mr-Dave will be wrapping up in early November 2016 and is expected to resume sometime in August 2017.
 
 ### _2016/10/20 - Break from being fork_
 
