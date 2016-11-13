@@ -7,11 +7,15 @@ To build with cmake run:
     cmake .
     make
 
-To build with debugging enable, use:
+To build with debugging enable (ie. disable optimisations and include debug symbols), use:
 
-    cmake . -DCMAKE_C_FLAGS='-O0 -g'
+    cmake . -DCMAKE_BUILD_TYPE=Debug
 
-To manual enable/disable options, use:
+To make a release build with debug symbols include:
+
+    cmake . -DCMAKE_C_FLAGS='-g'
+
+To manually enable/disable options, use:
 
     cmake . \
         -DWITH_FFMPEG=[ON|OFF] \
@@ -22,6 +26,9 @@ To manual enable/disable options, use:
         -DWITH_SDL=[ON|OFF] \
         -DWITH_SQLITE3=[ON|OFF]
 
+To show the commands being run by make, use:
+
+    make VERBOSE=1
 
 # macOS builds
 
