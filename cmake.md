@@ -35,4 +35,4 @@ To build inside Xcode instead (useful for developers) use:
 
     cmake -G Xcode .
 
-then open the generated .xcodeproj in Xcode.
+then open the generated .xcodeproj in Xcode. There is [currently a bug in cmake](https://gitlab.kitware.com/cmake/cmake/issues/16154#note_188104) that means you need to explicitly add /usr/local/lib to the linker path, otherwise Xcode will fail to find the ffmpeg libraries.
