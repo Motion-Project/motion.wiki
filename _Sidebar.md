@@ -3,6 +3,7 @@
 1. [FAQ](https://github.com/Motion-Project/motion/wiki/FAQ)
 1. [Compiling from Source](https://github.com/Motion-Project/motion/wiki/Compiling-from-sources)
 1. [cmake](https://github.com/Motion-Project/motion/wiki/cmake)
+1. [ffmpeg](https://github.com/Motion-Project/motion/wiki/ffmpeg)
 1. [Related Projects](https://github.com/Motion-Project/motion/wiki/Related-Projects)
 1. [Supported Hardware](https://github.com/Motion-Project/motion/wiki/Supported-hardware)
 1. [Technology](https://github.com/Motion-Project/motion/wiki/Technology)
