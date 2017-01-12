@@ -1,3 +1,18 @@
+### Q:  How do I ask a question such as "How do I make Motion do xxx?" 
+A:  The place to ask these questions will be either on the IRC channel [#motion](irc://irc.freenode.net/motion) or on the motion-user mailing list which can be subscribed [here](https://lists.sourceforge.net/lists/listinfo/motion-user).  It is important to use the mailing list for these questions rather than the github issues in order to gain the experience of a wider audience who may be able to address your question.  
+
+### Q:  How come Motion isn't working how I think it should.     
+A:  The first thing to do is to review the Motion [guide](http://htmlpreview.github.com/?https://github.com/Motion-Project/motion/blob/master/motion_guide.html).  Next, would be to discuss the situation/issue on the IRC channel [#motion](irc://irc.freenode.net/motion) or on the motion-user mailing list which can be subscribed [here](https://lists.sourceforge.net/lists/listinfo/motion-user).  Once it is confirmed that Motion is not working as intended, a bug or enhancement request may be appropriate for reporting in the github issue log.  
+
+### Q:  I am using application XXXX which is a front-end application for Motion and it is not working.  How do I fix my issue?      
+A:  Please keep in mind that the Motion developers do not use any front-end application.  You will need to set up and use Motion as a stand-alone application and validate that the issue remains.  Questions and answers from the Motion team will be framed with respect to how to configure Motion rather than the front end application.
+
+### Q:  It doesn't work.  Please help me.        
+A:  The developers have spent a considerable amount of time putting together a extensive user manual.  Before making a request it is polite to make sure that you have read the [guide](http://htmlpreview.github.com/?https://github.com/Motion-Project/motion/blob/master/motion_guide.html)
+
+### Q:  I've determined that there is a bug, how do I report it?   
+A:  The developers will need to know some key information in order to replicate, validate and ultimately resolve the issue.  First, you will need to validate that the issue occurs on the most recent release as posted [here](https://github.com/Motion-Project/motion/releases) or was built from the current github master branch.  Next, we will need a full log from startup to shutdown at the NTC log level.  Finally, we'll need the motion.conf and any applicable camera.conf files.  It is recommended that the logs and config files be edited to mask any camera IP address or usernames/passwords to preserve your privacy.  The preferred location for posting these files is on [gist](https://gist.github.com/) with only the link posted in the issue.  
+
 ### Q:  Does / will Motion support audio recording?    
 A:  Not for the foreseeable future.  In addition to the technical complexities and legal implications(covert recording of audio is not permitted in many countries), the maintainer believes in making sure the application keeps the focus on its core functionality of video.
 
