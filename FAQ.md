@@ -30,11 +30,8 @@ The Motion application is used across a extremely wide set of platforms.  In ord
 
 ### Q:  How do I run motion standalone if it came from a third party project, like MotionEyeOS
 log in remotely (via SSH/putty) or use a monitor+keyboard
-stop motionEye:
-  /etc/init.d/S85motioneye stop
-run motion manually:
-  cd /data/etc
-  motion -c motion.conf -d 5 -n
+stop motionEye: `/etc/init.d/S85motioneye stop`
+run motion manually:  `cd /data/etc ; motion -c motion.conf -d 5 -n`
 
 ***
 
