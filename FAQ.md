@@ -29,8 +29,11 @@ The Motion application is intended to be a small core component with many config
 The Motion application is used across a extremely wide set of platforms.  In order to support all of these platforms and hardware needs the Motion application is written only in C.  This is believed to provide the most flexibility without requiring additional libraries or specialized developers.
 
 ### Q:  How do I run motion standalone if it came from a third party project, like MotionEyeOS
+  
 log in remotely (via SSH/putty) or use a monitor+keyboard
+  
 stop motionEye: `/etc/init.d/S85motioneye stop`
+  
 run motion manually:  `cd /data/etc ; motion -c motion.conf -d 5 -n`
 
 ***
