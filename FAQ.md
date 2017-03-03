@@ -7,9 +7,6 @@ A:  The first thing to do is to review the Motion [guide](http://htmlpreview.git
 ### Q:  I am using application XXXX which is a front-end application for Motion and it is not working.  How do I fix my issue?      
 A:  Please keep in mind that the Motion developers do not use any front-end application.  You will need to set up and use Motion as a stand-alone application and validate that the issue remains.  Questions and answers from the Motion team will be framed with respect to how to configure Motion rather than the front end application.
 
-### Q:  It doesn't work.  Please help me.        
-A:  The developers have spent a considerable amount of time putting together a extensive user manual.  Before making a request it is polite to make sure that you have read the [guide](http://htmlpreview.github.com/?https://github.com/Motion-Project/motion/blob/master/motion_guide.html)
-
 ### Q:  I've determined that there is a bug, how do I report it?   
 A:  The developers will need to know some key information in order to replicate, validate and ultimately resolve the issue.  First, you will need to validate that the issue occurs on the most recent release as posted [here](https://github.com/Motion-Project/motion/releases) or was built from the current github master branch.  Next, we will need a full log from startup to shutdown at the NTC log level.  Finally, we'll need the motion.conf and any applicable camera.conf files.  It is recommended that the logs and config files be edited to mask any camera IP address or usernames/passwords to preserve your privacy.  The preferred location for posting these files is on [gist](https://gist.github.com/) with only the link posted in the issue.  
 
@@ -29,12 +26,24 @@ The Motion application is intended to be a small core component with many config
 The Motion application is used across a extremely wide set of platforms.  In order to support all of these platforms and hardware needs the Motion application is written only in C.  This is believed to provide the most flexibility without requiring additional libraries or specialized developers.
 
 ### Q:  How do I run motion standalone if it came from a third party project, like MotionEyeOS
-  
 log in remotely (via SSH/putty) or use a monitor+keyboard
-  
-stop motionEye: `/etc/init.d/S85motioneye stop`
-  
-run motion manually:  `cd /data/etc ; motion -c motion.conf -d 5 -n`
+
+stop motionEye: `/etc/init.d/S85motioneye stop`  
+
+run motion manually:  `cd /data/etc ; motion -c motion.conf -d 5 -n`  
+
+### Q:  How can I view streams of all my cameras at once on one page?
+The easiest way to see a tiled page of all cameras that are running Motion is to create a very simple html page.  Open up your favorite text editor and paste the following in, revise ipaddress:portnumber and then save as motionview.html Finally, open the file in a web browser.  
+
+```
+    <html>   
+    <body bgcolor=000000>   
+    <img src=http://ipaddress1:portnumber/ border="0" width=25%></a>   
+    <img src=http://ipaddress2:portnumber/ border="0" width=25%></a>   
+    <img src=http://ipaddress3:portnumber/ border="0" width=49%></a>   
+    </body>   
+    </html>  
+```
 
 ***
 
