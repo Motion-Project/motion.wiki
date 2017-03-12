@@ -4,7 +4,7 @@ The following is a list of other projects that relate to the Motion application:
 
 [motionEyeOS](https://github.com/ccrisan/motioneyeos/) : A lightweight distribution created especially for motionEye on single board computers.  
 
-If you are using `motioneye` or `motioneyeos` and having some issues that you think are realted to `motion`, please run motion standalone and provide the log:
+If you are using `motioneye` or `motioneyeos` and having some issues that you think are realted to `motion`, please [run motion standalone](https://github.com/Motion-Project/motion/wiki/motioneye) and provide the log:
 ```
 /etc/init.d/S85motioneye stop
 cd /data/etc
