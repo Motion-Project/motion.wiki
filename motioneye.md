@@ -10,6 +10,6 @@ motion -c motion.conf -d 6 -n
 ```
 systemctl stop motioneye  # for systemd
 /etc/init.d/motioneye stop  # for sysvinit
-cd /etc
+cd /etc/motioneye
 motion -c motion.conf -d 6 -n
 ```
