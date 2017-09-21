@@ -7,4 +7,4 @@
 1. [Related Projects](https://github.com/Motion-Project/motion/wiki/Related-Projects)
 1. [Supported Hardware](https://github.com/Motion-Project/motion/wiki/Supported-hardware)
 1. [Technology](https://github.com/Motion-Project/motion/wiki/Technology)
-1. [Technology](https://github.com/Motion-Project/motion/wiki/Privacy)
+1. [Privacy](https://github.com/Motion-Project/motion/wiki/Privacy)
