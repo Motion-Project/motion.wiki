@@ -26,5 +26,5 @@ grep -i "netcam_url\|netcam_userpass\|stream_authentication\|webcontrol_authenti
 
 Please replace all sensitive strings with `***removed***`
 
-In case of a leaked password  - change it as soon as possible
-If you reuse the same password across different accounts - change them to
+* In case of a leaked password  - change it as soon as possible
+* If you reuse the same password across different accounts - change them to
