@@ -1,4 +1,4 @@
-When developers ask you to provide config file, log or core dump, please be sure to remove all sensitive private info from the uploaded files.
+When developers ask you to provide config files, logs or a core dump, please be sure to remove all sensitive private info from the uploaded files.
 
 Potential issues are:
 
