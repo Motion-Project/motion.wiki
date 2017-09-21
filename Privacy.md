@@ -3,19 +3,19 @@ When developers ask you to provide config files, logs or a core dump, please be 
 Potential issues are:
 
 1. Camera username and password stored in config: all them are in plain text
-netcam_url http://camera/stream?user=admin&password=admin
-netcam_url http://admin:admin@camera/stream
-netcam_userpass admin:admin
-stream_authentication admin:admin
-webcontrol_authentication admin:admin
-database_password admin
+* netcam_url http://camera/stream?user=admin&password=admin
+* netcam_url http://admin:admin@camera/stream
+* netcam_userpass admin:admin
+* stream_authentication admin:admin
+* webcontrol_authentication admin:admin
+* database_password admin
 
 2. Public IP address or domain name as part of netcam url: may be attacked, unauthorized access
-netcam_url http://camera.publicdomain.com/stream
+* netcam_url http://camera.publicdomain.com/stream
 
 3. Log containing netcam url: it may leak credentials as part of url or base64 encoded
-Network Camera thread starting... for url (http://camera/stream?user=admin&password=admin)
-Authorization: Basic YWRtaW46YWRtaW4=
+* Network Camera thread starting... for url (http://camera/stream?user=admin&password=admin)
+* Authorization: Basic YWRtaW46YWRtaW4=
 
 4. Other private info may appear in log: server headers, user path, script parameters, etc
 
