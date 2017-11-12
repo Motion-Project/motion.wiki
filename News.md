@@ -1,5 +1,5 @@
 ### 2017/11/11 - Release 4.1
-Release 4.1 with revised debs has been released.  See the releases page.
+Version 4.1 with revised fixes, features and deb packages has been released and is available on the [releases](https://github.com/Motion-Project/motion/releases) page.  It is anticipated that future releases will continue to follow this annual cycle timing.
 
 ### _2016/10/30 - 2016/2017 Development Cycle_  
 The development time available from Mr-Dave will be wrapping up in early November 2016 and is expected to resume sometime in August 2017.
