@@ -1,4 +1,4 @@
-### _2017/11/11 - Release 4.1
+### 2017/11/11 - Release 4.1
 Release 4.1 with revised debs has been released.  See the releases page.
 
 ### _2016/10/30 - 2016/2017 Development Cycle_  
