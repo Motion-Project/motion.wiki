@@ -28,3 +28,6 @@ Please replace all sensitive strings with `***removed***`
 
 * In case of a leaked password  - change it as soon as possible
 * If you reuse the same password across different accounts - change them too
+
+
+If you need to encrypt a message for a developer, you can use Github's GPG key, like, https://api.github.com/users/tosiara/gpg_keys (or any current motion maintainer), then: $ echo "See my example video at https://youtube/blahblah" | gpg --encrypt --armor -r 30E4B487 (replace key id with the one you downloaded)
