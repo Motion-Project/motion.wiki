@@ -1,3 +1,5 @@
+
+
 When developers ask you to provide config files, logs or a core dump, please be sure to remove all sensitive private info from the uploaded files.
 
 Potential issues are:
@@ -29,6 +31,7 @@ Please replace all sensitive strings with `***removed***`
 * In case of a leaked password  - change it as soon as possible
 * If you reuse the same password across different accounts - change them too
 
+# Sending encrypted message to maintainers
 
 If you need to encrypt a message for a developer, you can use Github's GPG key. Example:
 ```
