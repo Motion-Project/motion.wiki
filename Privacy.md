@@ -37,7 +37,7 @@ If you need to encrypt a message for a developer, you can use Github's GPG key. 
 ```
 $ curl --silent https://api.github.com/users/tosiara/gpg_keys | jq -r '.[0].raw_key' > tosiara.asc
 $ gpg --import < tosiara.asc
-$ echo "See my example video at https://youtube/blahblah" | gpg --encrypt --armor -r tosiara@users.noreply.github.com
+$ echo "See my example video at https://youtube/blahblah" | gpg -e -a -r tosiara@users.noreply.github.com
 
 -----BEGIN PGP MESSAGE-----
 Version: GnuPG v1
